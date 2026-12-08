@@ -1,11 +1,4 @@
-/* =====================================================================
-   DATA.JS — Ovay eto daholo ny mombamomba anao (tsy mila mikitika code hafa)
-   Modifiez uniquement ce fichier pour personnaliser le portfolio.
 
-   Fiteny 3 : ny soratra tsirairay dia azo soratana hoe
-     { fr: "…", en: "…", mg: "…" }
-   na soratra tsotra (mitovy amin'ny fiteny rehetra).
-   ===================================================================== */
 window.PORTFOLIO = {
   profile: {
     firstName: "Masy Najaina",
@@ -80,7 +73,7 @@ window.PORTFOLIO = {
     ]
   },
 
-  // Entreprise — affichée sur l'accueil et dans l'écran de démarrage
+
   company: {
     name: "KORA COMPANY",
     full: "Kajy · Organisation · Réseau · Application",
@@ -150,7 +143,6 @@ window.PORTFOLIO = {
               mg: "Mpiara-manorina sy mpiara-mitantana ny KORA COMPANY; namolavola ny sehatra mitantana 100% ny ENS Toamasina." } }
   ],
 
-  // level : 3 = Expert · 2 = Avancé · 1 = Confirmé (optionnel : sans "level", aucun niveau n'est affiché)
   skills: [
     { category: { fr: "Développement full stack", en: "Full stack development", mg: "Famoronana Full Stack" }, items: [
       { name: { fr: "Conception d'applications web", en: "Web application design", mg: "Famolavolana fampiharana tranonkala" } },
@@ -201,7 +193,7 @@ window.PORTFOLIO = {
     ]}
   ],
 
-  // Technologies maîtrisées, par groupe — retirez ou ajoutez librement ; laissez [] pour masquer la section
+ 
   stack: [
     { group: { fr: "Langages de programmation", en: "Programming languages", mg: "Fiteny programmation" },
       items: ["Python", "JavaScript", "TypeScript", "PHP", "Java", "C", "C++", "C#", "Dart", "Kotlin", "Bash"] },
@@ -360,7 +352,7 @@ window.PORTFOLIO = {
     }
   ],
 
-  // Ajoutez vos certifications ici — laissez vide pour masquer le bloc
+ 
   certifications: [],
 
   projects: [
@@ -401,7 +393,7 @@ window.PORTFOLIO = {
       link: "", repo: "" }
   ],
 
-  // Langues — à vérifier / compléter
+  
   languages: [
     { name: "Malagasy", level: { fr: "Langue maternelle", en: "Native language", mg: "Fiteny reny" } },
     { name: { fr: "Français", en: "French", mg: "Frantsay" }, level: { fr: "Courant", en: "Fluent", mg: "Mahay tsara" } },
