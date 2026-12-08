@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Masy Najaina RATOLOJANAHARY — Développeur Full Stack</title>
+  <meta name="description" content="Portfolio de Masy Najaina RATOLOJANAHARY, développeur full stack spécialisé en intelligence artificielle et bases de données, Toamasina, Madagascar.">
+  <meta property="og:title" content="Masy Najaina RATOLOJANAHARY — Développeur Full Stack">
+  <meta property="og:description" content="Développeur full stack · IA & bases de données. Parcours professionnel et académique, projets et compétences.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="kora-logo-blanc.png">
+  <meta name="theme-color" content="#070a15">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <noscript><style>.boot{display:none}body.is-loading{overflow:auto}</style></noscript>
+</head>
+<body class="is-loading">
+  <!-- ===== Écran de démarrage (style installation) ===== -->
+  <div class="boot" id="boot" role="status" aria-live="polite">
+    <div class="boot__grid" aria-hidden="true"></div>
+    <div class="boot__center">
+      <div class="boot__logo k-halo" id="loaderLogo"></div>
+      <div class="boot__panel">
+        <div class="boot__row"><span class="boot__step" id="bootStep"></span><span class="boot__pct" id="bootPct">0%</span></div>
+        <div class="boot__bar"><i id="bootBar"></i></div>
+        <p class="boot__meta" id="bootMeta"></p>
+      </div>
+    </div>
+    <button class="boot__skip" id="bootSkip" type="button"></button>
+  </div>
+  <script src="kora-logo.js"></script>
+
+  <a class="skip" href="#content" data-i18n="skip">Aller au contenu</a>
+
+  <div class="shell">
+    <!-- ===== Sidebar ===== -->
+    <aside class="side" id="side">
+      <div class="side__top">
+        <a href="#accueil" class="id">
+          <span class="id__mark" id="idMark"></span>
+          <span class="id__text"><strong data-bind="fullName"></strong><small data-bind="title"></small></span>
+        </a>
+        <button class="menu-btn" id="menuBtn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span>
+        </button>
+      </div>
+
+      <!-- Langue -->
+      <div class="lang" id="lang" role="group" aria-label="Langue" data-i18n-aria="lang.label"></div>
+
+      <nav class="nav" id="nav" aria-label="Navigation">
+        <span class="nav__ind" id="navInd" aria-hidden="true"></span>
+        <a href="#accueil" data-view="accueil" data-i18n="nav.accueil">Accueil</a>
+        <a href="#profil" data-view="profil" data-i18n="nav.profil">Profil</a>
+        <a href="#expertises" data-view="expertises" data-i18n="nav.expertises">Expertises</a>
+        <a href="#competences" data-view="competences" data-i18n="nav.competences">Compétences</a>
+        <a href="#experience" data-view="experience" data-i18n="nav.experience">Expérience</a>
+        <a href="#formation" data-view="formation" data-i18n="nav.formation">Formation</a>
+        <a href="#projets" data-view="projets" data-i18n="nav.projets">Projets</a>
+        <a href="#contact" data-view="contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="side__foot">
+        <p class="status"><span class="status__dot"></span><span data-bind="availabilityShort"></span></p>
+        <div class="socials" id="sideSocials"></div>
+        <a href="#" class="cv-link" id="cvBtn"><span data-i18n="cv">Télécharger le CV</span> <span aria-hidden="true">↓</span></a>
+      </div>
+    </aside>
+
+    <!-- ===== Content ===== -->
+    <main class="content" id="content" tabindex="-1">
+
+      <!-- ACCUEIL -->
+      <section class="view view--home" id="accueil">
+        <div class="home-top">
+        <div class="home">
+          <div class="portrait st" id="portrait"></div>
+          <p class="eyebrow st" data-bind="location"></p>
+          <h1 class="home__name st"><span data-bind="firstName"></span> <span data-bind="lastName"></span></h1>
+          <p class="home__role-wrap st"><span class="home__role" data-bind="title"></span></p>
+          <p class="home__lead st" data-bind="summary"></p>
+          <div class="actions st">
+            <a href="#experience" class="btn btn--solid" data-i18n="home.cta1">Voir le parcours</a>
+            <a href="#contact" class="btn btn--line" data-i18n="home.cta2">Me contacter</a>
+          </div>
+        </div>
+        <aside class="kora-card st" id="koraCard">
+          <p class="kora-card__label"><span data-i18n="kora.label">Entreprise</span><span class="kora-card__since" id="koraSince"></span></p>
+          <div class="kora-card__logo k-halo" id="koraLogo"></div>
+          <div class="kora-card__body">
+            <p class="kora-card__role" id="koraRole"></p>
+            <p class="kora-card__text" id="koraText"></p>
+            <a class="kora-card__link" id="koraLink" target="_blank" rel="noopener"><span data-i18n="kora.fb">Page Facebook</span> ↗</a>
+          </div>
+        </aside>
+        </div>
+        <dl class="figures" id="figures"></dl>
+        <div class="home__links" id="homeLinks"></div>
+      </section>
+
+      <!-- PROFIL -->
+      <section class="view" id="profil">
+        <header class="vh">
+          <p class="eyebrow st" data-i18n="profil.eyebrow">Profil</p>
+          <h2 class="st" tabindex="-1" data-i18n-html="profil.h2"></h2>
+        </header>
+        <div class="profile">
+          <div class="profile__text" id="aboutText"></div>
+          <dl class="facts st" id="facts"></dl>
+        </div>
+      </section>
+
+      <!-- EXPERTISES -->
+      <section class="view" id="expertises">
+        <header class="vh">
+          <p class="eyebrow st" data-i18n="exp.eyebrow">Domaines d'expertise</p>
+          <h2 class="st" tabindex="-1" data-i18n-html="exp.h2"></h2>
+        </header>
+        <div class="cards" id="expertiseGrid"></div>
+      </section>
+
+      <!-- COMPETENCES -->
+      <section class="view" id="competences">
+        <header class="vh">
+          <p class="eyebrow st" data-i18n="skills.eyebrow">Compétences techniques</p>
+          <h2 class="st" tabindex="-1" data-i18n-html="skills.h2"></h2>
+        </header>
+        <div class="skills st">
+          <div class="skills__tabs" role="tablist" id="skillTabs" data-i18n-aria="skills.tabs"></div>
+          <div class="skills__panel" role="tabpanel" id="skillPanel"></div>
+        </div>
+        <div class="legend st">
+          <span><i class="lv" data-l="3"><b></b><b></b><b></b></i><span data-i18n="lv.3">Expert</span></span>
+          <span><i class="lv" data-l="2"><b></b><b></b><b></b></i><span data-i18n="lv.2">Avancé</span></span>
+          <span><i class="lv" data-l="1"><b></b><b></b><b></b></i><span data-i18n="lv.1">Confirmé</span></span>
+        </div>
+        <h3 class="sub st" data-i18n="stack.title">Environnement technologique</h3>
+        <div class="stack st" id="stack"></div>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section class="view" id="experience">
+        <header class="vh">
+          <p class="eyebrow st" data-i18n="xp.eyebrow">Parcours professionnel</p>
+          <h2 class="st" tabindex="-1" data-i18n-html="xp.h2"></h2>
+        </header>
+        <ol class="timeline" id="expTimeline"></ol>
+      </section>
+
+      <!-- FORMATION -->
+      <section class="view" id="formation">
+        <header class="vh">
+          <p class="eyebrow st" data-i18n="edu.eyebrow">Parcours académique</p>
+          <h2 class="st" tabindex="-1" data-i18n-html="edu.h2"></h2>
+        </header>
+        <div class="edu">
+          <ol class="timeline timeline--edu" id="eduTimeline"></ol>
+          <div class="certs st">
+            <h3 data-i18n="certs.title">Certifications professionnelles</h3>
+            <ul id="certList"></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJETS -->
+      <section class="view" id="projets">
+        <header class="vh">
+          <p class="eyebrow st" data-i18n="proj.eyebrow">Réalisations</p>
+          <h2 class="st" tabindex="-1" data-i18n-html="proj.h2"></h2>
+        </header>
+        <div class="filters st" id="projectFilters" role="group" data-i18n-aria="filter.label"></div>
+        <div class="cards cards--projects" id="projectGrid"></div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="view" id="contact">
+        <header class="vh">
+          <p class="eyebrow st" data-i18n="contact.eyebrow">Contact</p>
+          <h2 class="st" tabindex="-1" data-i18n-html="contact.h2"></h2>
+          <p class="lead st" data-i18n="contact.lead"></p>
+        </header>
+        <div class="contact">
+          <form class="form st" id="contactForm" novalidate>
+            <div class="row">
+              <div class="field"><input id="f-name" name="name" placeholder=" " autocomplete="name" required minlength="2"><label for="f-name" data-i18n="f.name">Nom complet</label><p class="err"></p></div>
+              <div class="field"><input id="f-email" name="email" type="email" placeholder=" " autocomplete="email" required><label for="f-email" data-i18n="f.email">Adresse email</label><p class="err"></p></div>
+            </div>
+            <div class="row">
+              <div class="field"><input id="f-company" name="company" placeholder=" " autocomplete="organization"><label for="f-company"><span data-i18n="f.company">Organisation</span> <em data-i18n="f.optional">(facultatif)</em></label><p class="err"></p></div>
+              <div class="field field--select">
+                <select id="f-type" name="type" required>
+                  <option value="" disabled selected></option>
+                  <option value="emploi" data-i18n="f.o1">Offre d'emploi / stage</option>
+                  <option value="projet" data-i18n="f.o2">Projet web ou logiciel</option>
+                  <option value="formation" data-i18n="f.o3">Formation</option>
+                  <option value="collaboration" data-i18n="f.o4">Collaboration</option>
+                  <option value="autre" data-i18n="f.o5">Autre demande</option>
+                </select>
+                <label for="f-type" data-i18n="f.type">Type de demande</label><p class="err"></p>
+              </div>
+            </div>
+            <div class="field">
+              <textarea id="f-msg" name="message" rows="6" placeholder=" " required minlength="20" maxlength="2000"></textarea>
+              <label for="f-msg" data-i18n="f.msg">Votre message</label>
+              <p class="err"></p><span class="count" id="msgCount">0 / 2000</span>
+            </div>
+            <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="form__foot">
+              <button class="btn btn--solid" type="submit" id="sendBtn"><span class="btn__label" data-i18n="f.send">Envoyer le message</span><span class="spinner" aria-hidden="true"></span></button>
+              <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+
+          <aside class="direct st">
+            <h3 data-i18n="direct.title">Coordonnées</h3>
+            <dl>
+              <dt data-i18n="k.email">Email</dt>
+              <dd><a id="mailLink" href="#"></a> <button class="copy" id="copyMail" type="button" data-i18n="copy">Copier</button></dd>
+              <dt data-i18n="k.phone">Téléphone</dt><dd data-bind="phone"></dd>
+              <dt data-i18n="k.location">Localisation</dt><dd data-bind="location"></dd>
+              <dt data-i18n="k.availability">Disponibilité</dt><dd data-bind="availability"></dd>
+              <dt>Facebook</dt><dd class="fb-links" id="fbLinks"></dd>
+            </dl>
+            <div class="socials" id="contactSocials"></div>
+          </aside>
+        </div>
+      </section>
+
+      <footer class="foot">
+        <p>© <span id="year"></span> <span data-bind="fullName"></span></p>
+        <p class="foot__nav"><a href="#" id="prevLink"></a><a href="#" id="nextLink"></a></p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="i18n.js"></script>
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
