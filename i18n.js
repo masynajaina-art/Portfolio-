@@ -1,7 +1,4 @@
-/* =====================================================================
-   I18N.JS — Textes de l'interface en 3 langues (fr · en · mg)
-   Les contenus du profil (expériences, projets…) sont dans data.js.
-   ===================================================================== */
+
 window.I18N = {
   fr: {
     "boot.s1": "Initialisation du système…", "boot.s2": "Chargement des modules…", "boot.s3": "Configuration de l'interface…", "boot.s4": "Installation terminée",
